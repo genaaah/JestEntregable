@@ -10,7 +10,7 @@ import { AppService } from './app.service';
     TypeOrmModule.forRoot({
       type: 'mysql',
       host: 'localhost',
-      port: 3306,
+      port: 5432,
       username: 'root',
       password: 'admin',
       database: 'notebooks',
